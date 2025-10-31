@@ -1,0 +1,29 @@
+* {
+	padding: 0;
+	margin: 0;
+	box-sizing: border-box;
+	text-align: center;*/
+}
+
+h1 {
+	text-align: center;
+	color: #f63ba2;
+}
+
+h1,h2,h3 {
+	margin-bottom: 5px;
+	margin-top: 10px;
+}
+
+figure img {
+	width: 200px;
+}
+
+figure {
+  display: inline-block;   /* 이미지 크기만큼 figure 크기 */*/
+  position: relative;      /* figcaption 기준 */
+}
+
+
+
+
